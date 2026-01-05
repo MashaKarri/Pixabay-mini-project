@@ -1,0 +1,26 @@
+{
+  "name": "pixabay-mini-project",
+  "version": "1.0.0",
+  "description": "Pixabay project",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/*.html --no-cache --public-url ./",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MashaKarri/Pixabay-mini-project.git"
+  },
+  "author": "Mariya Dovgalyuk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MashaKarri/Pixabay-mini-project/issues"
+  },
+  "homepage": "https://github.com/MashaKarri/Pixabay-mini-project",
+  "dependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.3",
+    "sass": "^1.97.1"
+  }
+}
